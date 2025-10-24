@@ -1,0 +1,89 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Rowdies:wght@300;400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+*{
+    padding: 0;
+    margin: 0;
+    text-decoration: none;
+    background-color: #1B1A1E;
+    color: #F5F2E7;
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+}
+
+
+.header{
+    padding: 30px;
+    display: flex;
+    justify-content: space-around;
+    font-size: large;
+    font-weight: 300;
+}
+.logo{
+    display: flex;
+}
+.logo h1{
+    font-family: "Rowdies", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 596;
+    font-style: normal;
+    color:#E3D4FF;
+}
+nav ul{
+    display: flex;
+    gap: 40px;
+    list-style: none;
+    font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  padding-top: 10px;
+}
+nav ul li a{
+    transition: all 0.5s;
+}
+nav ul li a:hover{
+   border-radius: 8px;
+   background-color: #D6B9FC;
+   border: none;
+   padding: 7px;
+   color:rgb(29, 28, 28);
+}
+.body-section{
+    margin-top: 30px;
+    text-align: center;
+}
+span{
+    color: #838CE5 ;
+    font-style: italic;
+    font-size: larger;
+    font-weight: bold;
+}
+.text{
+    line-height: 30px;
+    font-family: "Poppins", sans-serif;
+    justify-items: center;
+    padding-top: 20px;
+}
+.socials{
+    display: flex;
+}
+.socials li{
+    gap: 20px;
+    padding: 8px;
+    transition: all 0.4s ease; 
+    transform: translateY(0);
+    list-style: none;
+}
+.socials li:hover{
+    transform: translateY(-10px);
+}
+.right img{
+    filter: drop-shadow(1px 1px 30px  #838CE5);
+    border-radius: 50%;
+    width: 20%;
+}
+.right{
+    display: flex;
+  justify-content: center; 
+}
